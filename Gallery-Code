@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ================= META SETTINGS ================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ================= PAGE TITLE ================= -->
+    <title>Shift The Lens</title>
+
+    <!-- ================= GOOGLE FONTS (OPTIONAL) ================= -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Playfair+Display&family=Roboto&display=swap" rel="stylesheet">
+
+    <!-- ================= CSS STYLING ================= -->
+    <style>
+        /* ===== CHANGE BACKGROUND IMAGE HERE ===== */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url(https://www.istockphoto.com/stock-photos/nature-and-landscapes) no-repeat center center/cover;
+            color: #e2e8f0;
+        }
+
+        /* ===== OPTIONAL OVERLAY FOR READABILITY ===== */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            z-index: -1;
+        }
+
+        /* ===== HEADER FONT CUSTOMIZATION ===== */
+        header {
+            text-align: center;
+            padding: 20px;
+            background: rgba(20, 83, 45, 0.8);
+            font-family: 'Playfair Display', serif; /* CHANGE HEADER FONT HERE */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            font-family: 'Poppins', sans-serif; /* CHANGE SUBTITLE FONT HERE */
+        }
+
+        /* ===== GALLERY FONT CUSTOMIZATION ===== */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(30, 41, 59, 0.9);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .caption {
+            padding: 10px;
+            text-align: center;
+            font-family: 'Roboto', sans-serif; /* CHANGE CAPTION FONT HERE */
+        }
+
+        /* ===== FOOTER FONT CUSTOMIZATION ===== */
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: rgba(20, 83, 45, 0.8);
+            font-family: 'Poppins', sans-serif; /* CHANGE FOOTER FONT HERE */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ================= HEADER SECTION ================= -->
+    <header>
+        <h1>Shift The Lens</h1>
+        <!-- ===== DESCRIPTION TEXT (Smaller subtitle under title) ===== -->
+        <p class="subtitle">Creativity that's never limited by a device</p>
+    </header>
+
+    <!-- ================= GALLERY SECTION ================= -->
+    <section class="gallery">
+
+        <!-- ===== IMAGE CARD 1 ===== -->
+        <div class="card">
+            <img src="images/forest.jpg" alt="Forest">
+            <div class="caption">Misty Forest</div>
+        </div>
+
+        <!-- ===== IMAGE CARD 2 ===== -->
+        <div class="card">
+            <img src="images/mountain.jpg" alt="Mountain">
+            <div class="caption">Mountain Peaks</div>
+        </div>
+
+        <!-- ===== IMAGE CARD 3 ===== -->
+        <div class="card">
+            <img src="images/lake.jpg" alt="Lake">
+            <div class="caption">Calm Lake</div>
+        </div>
+
+        <!-- ===== IMAGE CARD 4 ===== -->
+        <div class="card">
+            <img src="images/beach.jpg" alt="Beach">
+            <div class="caption">Golden Beach</div>
+        </div>
+
+        <!-- ===== IMAGES ===== -->
+        <!-- Copy one of the card blocks above and change the image path + caption -->
+
+    </section>
+
+    <!-- ================= FOOTER SECTION ================= -->
+    <footer>
+        <p>© 2026 Nature Gallery | Aedrielle Mesa BSCS 1A</p>
+    </footer>
+
+</body>
+</html>
